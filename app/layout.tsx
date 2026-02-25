@@ -15,6 +15,10 @@ export const metadata: Metadata = {
   },
   description:
     "Green COP converts plant-based waste into sustainable biofuels for maritime and aviation. ISCC certified, patented process, 30% less NOx emissions.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
   openGraph: {
     title: "Green COP — Biofuels from Biowaste",
     description:
@@ -22,12 +26,14 @@ export const metadata: Metadata = {
     siteName: "Green COP",
     locale: "en_SG",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Green COP — Biofuels from Biowaste",
     description:
       "Converting plant-based waste into sustainable biofuels for maritime and aviation.",
+    images: ["/og-image.png"],
   },
   metadataBase: new URL("https://greencop.sg"),
 };
