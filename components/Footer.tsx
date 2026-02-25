@@ -8,32 +8,66 @@ const PAGE_LINKS = [
   { label: "Contact", href: "/contact" },
 ];
 
+const CERTIFICATIONS = [
+  "ISCC Certified",
+  "Patent Pending",
+  "ISO Compliant",
+];
+
 export default function Footer() {
   return (
-    <footer className="bg-dark text-white/60">
-      <div className="mx-auto max-w-7xl px-6 py-16">
-        {/* 3-column grid */}
-        <div className="grid gap-12 md:grid-cols-3">
+    <footer className="relative bg-dark text-white/60 overflow-hidden">
+      {/* Top gradient line */}
+      <div className="h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
+
+      {/* Decorative background orb */}
+      <div
+        className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full opacity-[0.04] pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(circle, var(--color-primary-light), transparent 70%)",
+        }}
+      />
+
+      <div className="relative mx-auto max-w-7xl px-6 py-16">
+        {/* 4-column grid */}
+        <div className="grid gap-12 md:grid-cols-4">
           {/* Col 1 — Brand */}
-          <div>
-            <span className="font-display text-xl font-bold text-white">
+          <div className="md:col-span-1">
+            <span
+              className="text-xl font-bold text-white"
+              style={{ fontFamily: "var(--font-display)" }}
+            >
               Green COP
             </span>
             <p className="mt-4 max-w-xs text-sm leading-relaxed">
               Converting plant-based waste into sustainable biofuels for
               maritime and aviation.
             </p>
+            {/* Certification badges */}
+            <div className="mt-5 flex flex-wrap gap-2">
+              {CERTIFICATIONS.map((cert) => (
+                <span
+                  key={cert}
+                  className="inline-flex items-center px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-white/40 text-[10px] font-medium uppercase tracking-wider"
+                >
+                  {cert}
+                </span>
+              ))}
+            </div>
           </div>
 
           {/* Col 2 — Page links */}
           <div>
-            <h4 className="text-sm font-semibold text-white">Pages</h4>
-            <ul className="mt-4 flex flex-col gap-3">
+            <h4 className="text-xs font-semibold text-white uppercase tracking-widest mb-5">
+              Pages
+            </h4>
+            <ul className="flex flex-col gap-3">
               {PAGE_LINKS.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm transition-colors duration-200 hover:text-primary"
+                    className="text-sm transition-colors duration-200 hover:text-primary-light"
                   >
                     {link.label}
                   </Link>
@@ -42,18 +76,32 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Col 3 — Contact */}
+          {/* Col 3 — Solutions */}
           <div>
-            <h4 className="text-sm font-semibold text-white">Contact</h4>
-            <ul className="mt-4 flex flex-col gap-3">
+            <h4 className="text-xs font-semibold text-white uppercase tracking-widest mb-5">
+              Solutions
+            </h4>
+            <ul className="flex flex-col gap-3 text-sm">
+              <li>Biofuels</li>
+              <li>Green Chemicals</li>
+              <li>Soluble Lignin</li>
+              <li>Feedstock Processing</li>
+            </ul>
+          </div>
+
+          {/* Col 4 — Connect */}
+          <div>
+            <h4 className="text-xs font-semibold text-white uppercase tracking-widest mb-5">
+              Connect
+            </h4>
+            <ul className="flex flex-col gap-3">
               <li>
                 <a
-                  href="http://linkedin.com/company/green-cop"
+                  href="https://linkedin.com/company/green-cop"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm transition-colors duration-200 hover:text-primary"
+                  className="inline-flex items-center gap-2 text-sm transition-colors duration-200 hover:text-primary-light"
                 >
-                  {/* LinkedIn icon */}
                   <svg
                     className="h-4 w-4"
                     fill="currentColor"
@@ -65,10 +113,18 @@ export default function Footer() {
                   LinkedIn
                 </a>
               </li>
+              <li className="text-sm">
+                <a
+                  href="mailto:info@greencop.sg"
+                  className="transition-colors duration-200 hover:text-primary-light"
+                >
+                  info@greencop.sg
+                </a>
+              </li>
               <li className="mt-2">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-1 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-transform duration-200 hover:scale-105"
+                  className="inline-flex items-center gap-1 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:scale-105 hover:shadow-lg hover:shadow-primary/20"
                 >
                   Get in Touch&nbsp;&rarr;
                 </Link>
@@ -78,9 +134,18 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs sm:flex-row">
-          <p>&copy; {new Date().getFullYear()} Green COP Pte. Ltd. All rights reserved.</p>
-          <p className="text-white/40">Biofuels from Biowaste</p>
+        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs sm:flex-row">
+          <p>
+            &copy; {new Date().getFullYear()} Green COP Pte. Ltd. All rights
+            reserved.
+          </p>
+          <div className="flex items-center gap-6">
+            <span className="text-white/30">Singapore &middot; Malaysia</span>
+            <span className="text-white/20">|</span>
+            <span className="text-primary/60 font-medium">
+              Biofuels from Biowaste
+            </span>
+          </div>
         </div>
       </div>
     </footer>

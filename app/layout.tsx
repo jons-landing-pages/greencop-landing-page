@@ -3,6 +3,7 @@ import "@/app/globals.css";
 import ClientNav from "@/components/ClientNav";
 import Footer from "@/components/Footer";
 import AmbientBg from "@/components/AmbientBg";
+import GradientCursor from "@/components/ui/GradientCursor";
 import ScrollProgress from "@/components/ScrollProgress";
 import PreFooterCTA from "@/components/PreFooterCTA";
 import BackToTop from "@/components/BackToTop";
@@ -51,7 +52,45 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          // Safe: hardcoded JSON-LD structured data, no user input
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Green COP Pte. Ltd.",
+              url: "https://greencop.sg",
+              description:
+                "Green COP converts plant-based waste into sustainable biofuels for maritime and aviation using patented technology.",
+              foundingDate: "2021",
+              address: [
+                {
+                  "@type": "PostalAddress",
+                  addressLocality: "Singapore",
+                  addressCountry: "SG",
+                },
+                {
+                  "@type": "PostalAddress",
+                  addressLocality: "Johor",
+                  addressRegion: "Johor",
+                  addressCountry: "MY",
+                },
+              ],
+              sameAs: ["https://linkedin.com/company/green-cop"],
+              knowsAbout: [
+                "Biofuels",
+                "Biowaste conversion",
+                "Maritime fuel",
+                "Aviation fuel",
+                "Circular economy",
+                "ISCC certification",
+              ],
+            }),
+          }}
+        />
         <AmbientBg />
+        <GradientCursor />
         <ScrollProgress />
         <div className="relative z-10">
           <ClientNav />

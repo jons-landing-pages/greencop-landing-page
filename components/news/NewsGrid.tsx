@@ -40,7 +40,7 @@ export default function NewsGrid() {
               rel="noopener noreferrer"
               variants={staggerItem}
               whileHover={{ scale: 1.02, y: -4 }}
-              className="rounded-2xl overflow-hidden bg-white border border-primary/10 shadow-sm block group"
+              className="rounded-2xl overflow-hidden bg-white border border-primary/10 shadow-sm block group card-shimmer"
             >
               {/* Colored header strip */}
               <div

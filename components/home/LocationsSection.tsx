@@ -52,7 +52,7 @@ export default function LocationsSection() {
               key={loc.country}
               variants={staggerItem}
               whileHover={{ scale: 1.02, y: -4 }}
-              className="rounded-2xl p-8 bg-white shadow-sm border border-primary/10"
+              className="rounded-2xl p-8 bg-white shadow-sm border border-primary/10 card-shimmer"
               style={{ borderTop: `3px solid ${loc.accentColor}` }}
             >
               <span className="text-4xl mb-4 block">{loc.flag}</span>

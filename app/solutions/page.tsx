@@ -3,6 +3,7 @@ import PageHero from "@/components/PageHero";
 import WhyGreenCOP from "@/components/solutions/WhyGreenCOP";
 import InnovationEdge from "@/components/solutions/InnovationEdge";
 import ProcessDiagram from "@/components/solutions/ProcessDiagram";
+import AnimatedProcessFlow from "@/components/solutions/AnimatedProcessFlow";
 import FeedstockGrid from "@/components/solutions/FeedstockGrid";
 import MilestonesTimeline from "@/components/solutions/MilestonesTimeline";
 
@@ -17,6 +18,7 @@ export default function SolutionsPage() {
       <WhyGreenCOP />
       <InnovationEdge />
       <ProcessDiagram />
+      <AnimatedProcessFlow />
       <FeedstockGrid />
       <MilestonesTimeline />
     </main>

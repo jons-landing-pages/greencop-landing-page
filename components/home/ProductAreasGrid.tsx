@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer, staggerItem } from "@/lib/animations";
 import { products } from "@/lib/products";
+import TiltCard from "@/components/ui/TiltCard";
 
 export default function ProductAreasGrid() {
   return (
@@ -38,28 +39,27 @@ export default function ProductAreasGrid() {
           className="grid grid-cols-1 md:grid-cols-3 gap-6"
         >
           {products.map((p) => (
-            <motion.div
-              key={p.num}
-              variants={staggerItem}
-              whileHover={{ scale: 1.02, y: -4 }}
-              className="rounded-2xl p-8 bg-white shadow-sm border-l border-r border-b border-primary/10"
-              style={{ borderTop: `3px solid ${p.accentColor}` }}
-            >
-              <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-bold text-sm mb-4">
-                {p.num}
-              </span>
-              <h3
-                className="text-lg font-bold text-dark mb-2"
-                style={{ fontFamily: "var(--font-display)" }}
+            <motion.div key={p.num} variants={staggerItem}>
+              <TiltCard
+                className="rounded-2xl p-8 bg-white shadow-sm border-l border-r border-b border-primary/10 card-shimmer"
+                style={{ borderTop: `3px solid ${p.accentColor}` }}
               >
-                {p.title}
-              </h3>
-              <p
-                className="text-sm leading-relaxed"
-                style={{ color: "var(--color-muted)" }}
-              >
-                {p.description}
-              </p>
+                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-bold text-sm mb-4">
+                  {p.num}
+                </span>
+                <h3
+                  className="text-lg font-bold text-dark mb-2"
+                  style={{ fontFamily: "var(--font-display)" }}
+                >
+                  {p.title}
+                </h3>
+                <p
+                  className="text-sm leading-relaxed"
+                  style={{ color: "var(--color-muted)" }}
+                >
+                  {p.description}
+                </p>
+              </TiltCard>
             </motion.div>
           ))}
         </motion.div>
