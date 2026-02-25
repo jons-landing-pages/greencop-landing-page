@@ -60,6 +60,9 @@ export default function LeadershipGrid() {
               <p className="text-primary text-sm font-medium mt-1">
                 {member.role}
               </p>
+              <p className="text-xs leading-relaxed mt-2" style={{ color: "var(--color-muted)" }}>
+                {member.bio}
+              </p>
               <a
                 href={member.linkedin}
                 target="_blank"

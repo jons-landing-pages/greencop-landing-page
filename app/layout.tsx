@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import AmbientBg from "@/components/AmbientBg";
 import ScrollProgress from "@/components/ScrollProgress";
 import PreFooterCTA from "@/components/PreFooterCTA";
+import BackToTop from "@/components/BackToTop";
 
 export const metadata: Metadata = {
   title: {
@@ -42,6 +43,7 @@ export default function RootLayout({
           {children}
           <PreFooterCTA />
           <Footer />
+          <BackToTop />
         </div>
       </body>
     </html>
