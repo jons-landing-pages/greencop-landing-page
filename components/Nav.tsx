@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -38,8 +39,6 @@ export default function Nav() {
     ? "text-dark/70 hover:text-primary"
     : "text-white/80 hover:text-white";
 
-  const logoColor = scrolled ? "text-primary" : "text-white";
-
   return (
     <motion.header
       initial={{ y: -20, opacity: 0 }}
@@ -53,11 +52,18 @@ export default function Nav() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Logo */}
-        <Link
-          href="/"
-          className={`font-display text-xl font-bold tracking-tight transition-colors duration-300 ${logoColor}`}
-        >
-          Green COP
+        <Link href="/" className="shrink-0">
+          <Image
+            src="/greencop_logo_long.png"
+            alt="Green COP"
+            width={160}
+            height={40}
+            className="h-8 w-auto transition-[filter] duration-300"
+            style={{
+              filter: scrolled ? "none" : "brightness(0) invert(1)",
+            }}
+            priority
+          />
         </Link>
 
         {/* Desktop links */}

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const PAGE_LINKS = [
@@ -34,12 +35,14 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-4">
           {/* Col 1 — Brand */}
           <div className="md:col-span-1">
-            <span
-              className="text-xl font-bold text-white"
-              style={{ fontFamily: "var(--font-display)" }}
-            >
-              Green COP
-            </span>
+            <Image
+              src="/greencop_logo_long.png"
+              alt="Green COP"
+              width={160}
+              height={40}
+              className="h-8 w-auto"
+              style={{ filter: "brightness(0) invert(1)" }}
+            />
             <p className="mt-4 max-w-xs text-sm leading-relaxed">
               Converting plant-based waste into sustainable biofuels for
               maritime and aviation.
