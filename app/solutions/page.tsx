@@ -1,0 +1,23 @@
+"use client";
+import PageHero from "@/components/PageHero";
+import WhyGreenCOP from "@/components/solutions/WhyGreenCOP";
+import InnovationEdge from "@/components/solutions/InnovationEdge";
+import ProcessDiagram from "@/components/solutions/ProcessDiagram";
+import FeedstockGrid from "@/components/solutions/FeedstockGrid";
+import CTABanner from "@/components/solutions/CTABanner";
+
+export default function SolutionsPage() {
+  return (
+    <main>
+      <PageHero
+        title="Solutions"
+        subtitle="Patented technology enabling biofuel production from plant-based waste"
+      />
+      <WhyGreenCOP />
+      <InnovationEdge />
+      <ProcessDiagram />
+      <FeedstockGrid />
+      <CTABanner />
+    </main>
+  );
+}
