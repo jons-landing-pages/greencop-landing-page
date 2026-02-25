@@ -4,7 +4,7 @@ import WhyGreenCOP from "@/components/solutions/WhyGreenCOP";
 import InnovationEdge from "@/components/solutions/InnovationEdge";
 import ProcessDiagram from "@/components/solutions/ProcessDiagram";
 import FeedstockGrid from "@/components/solutions/FeedstockGrid";
-import CTABanner from "@/components/solutions/CTABanner";
+import MilestonesTimeline from "@/components/solutions/MilestonesTimeline";
 
 export default function SolutionsPage() {
   return (
@@ -18,7 +18,7 @@ export default function SolutionsPage() {
       <InnovationEdge />
       <ProcessDiagram />
       <FeedstockGrid />
-      <CTABanner />
+      <MilestonesTimeline />
     </main>
   );
 }
