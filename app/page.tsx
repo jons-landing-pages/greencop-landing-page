@@ -4,6 +4,7 @@ import PartnersBar from "@/components/home/PartnersBar";
 import WhatWeDo from "@/components/home/WhatWeDo";
 import ProductAreasGrid from "@/components/home/ProductAreasGrid";
 import ImpactStats from "@/components/home/ImpactStats";
+import RecognitionStrip from "@/components/home/RecognitionStrip";
 import QuoteBanner from "@/components/home/QuoteBanner";
 import VideoSection from "@/components/home/VideoSection";
 import AboutNewsTeaser from "@/components/home/AboutNewsTeaser";
@@ -17,6 +18,7 @@ export default function HomePage() {
       <WhatWeDo />
       <ProductAreasGrid />
       <ImpactStats />
+      <RecognitionStrip />
       <QuoteBanner />
       <VideoSection />
       <AboutNewsTeaser />
