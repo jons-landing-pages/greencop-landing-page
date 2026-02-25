@@ -3,6 +3,8 @@ import "@/app/globals.css";
 import ClientNav from "@/components/ClientNav";
 import Footer from "@/components/Footer";
 import AmbientBg from "@/components/AmbientBg";
+import ScrollProgress from "@/components/ScrollProgress";
+import PreFooterCTA from "@/components/PreFooterCTA";
 
 export const metadata: Metadata = {
   title: {
@@ -34,9 +36,11 @@ export default function RootLayout({
       </head>
       <body>
         <AmbientBg />
+        <ScrollProgress />
         <div className="relative z-10">
           <ClientNav />
           {children}
+          <PreFooterCTA />
           <Footer />
         </div>
       </body>

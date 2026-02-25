@@ -49,3 +49,22 @@ body {
 .animate-cta-pulse {
   animation: ctaPulse 2.5s ease-in-out infinite;
 }
+
+/* Custom selection color */
+::selection {
+  background-color: rgba(22, 163, 74, 0.2);
+  color: var(--color-dark);
+}
+
+/* Smooth gradient fade for section transitions */
+.section-fade-top::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, var(--color-bg), transparent);
+  pointer-events: none;
+  z-index: 1;
+}

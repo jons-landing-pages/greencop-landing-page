@@ -21,7 +21,7 @@ export default function WhatWeDo() {
               style={{
                 height: "320px",
                 backgroundImage:
-                  "url('https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800&q=80')",
+                  "url('https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=800&q=80')",
                 backgroundSize: "cover",
                 backgroundPosition: "center",
               }}
