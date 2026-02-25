@@ -4,11 +4,14 @@ const partners = [
   { name: "ISCC", category: "Certified" },
   { name: "CNA", category: "Featured" },
   { name: "S&P Global", category: "Featured" },
+  { name: "Xinhua Daily", category: "Featured" },
   { name: "NUS", category: "Partner" },
-  { name: "PIER71 & MPA", category: "Supported" },
+  { name: "University of Malaya", category: "Partner" },
+  { name: "IOI Group", category: "Partner" },
+  { name: "NUS-Grip", category: "Participated" },
+  { name: "PIER71 & MPA", category: "Participated" },
   { name: "Shell StartupEngine", category: "Participated" },
   { name: "NUS Enterprise", category: "Supported" },
-  { name: "IOI Group", category: "Partner" },
 ];
 
 export default function PartnersBar() {

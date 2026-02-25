@@ -5,6 +5,7 @@ import WhatWeDo from "@/components/home/WhatWeDo";
 import ProductAreasGrid from "@/components/home/ProductAreasGrid";
 import ImpactStats from "@/components/home/ImpactStats";
 import QuoteBanner from "@/components/home/QuoteBanner";
+import VideoSection from "@/components/home/VideoSection";
 import AboutNewsTeaser from "@/components/home/AboutNewsTeaser";
 import LocationsSection from "@/components/home/LocationsSection";
 
@@ -17,6 +18,7 @@ export default function HomePage() {
       <ProductAreasGrid />
       <ImpactStats />
       <QuoteBanner />
+      <VideoSection />
       <AboutNewsTeaser />
       <LocationsSection />
     </main>

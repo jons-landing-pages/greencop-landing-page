@@ -9,7 +9,7 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1605980776566-0486c3b394f2?w=1600&q=80')`,
+          backgroundImage: `url('https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=1600&q=80')`,
         }}
       />
       {/* Dark overlay */}
