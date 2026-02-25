@@ -78,6 +78,14 @@ export default function ContactSection() {
               </div>
             </div>
           </div>
+
+          {/* Response time note */}
+          <div className="mt-8 rounded-xl p-4 bg-bg-alt border border-primary/10">
+            <p className="text-xs font-medium text-dark/60">
+              <span className="text-primary font-semibold">Typical response time:</span>{" "}
+              We aim to respond within 2 business days. For urgent inquiries, please mention it in your subject line.
+            </p>
+          </div>
         </motion.div>
 
         {/* Contact form */}

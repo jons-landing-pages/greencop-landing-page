@@ -1,12 +1,30 @@
 "use client";
 import { motion } from "framer-motion";
-import { staggerContainer, staggerItem } from "@/lib/animations";
+import { fadeInUp, staggerContainer, staggerItem } from "@/lib/animations";
 import { newsItems } from "@/lib/news";
 
 export default function NewsGrid() {
   return (
     <section className="py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={fadeInUp.initial}
+          whileInView={fadeInUp.animate}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={fadeInUp.transition}
+          className="text-center mb-14"
+        >
+          <h2
+            className="text-3xl md:text-4xl font-bold text-dark"
+            style={{ fontFamily: "var(--font-display)" }}
+          >
+            Latest <span className="text-primary">Coverage</span>
+          </h2>
+          <p className="mt-3 max-w-lg mx-auto" style={{ color: "var(--color-muted)" }}>
+            Green COP in the news — press coverage and company announcements.
+          </p>
+        </motion.div>
+
         <motion.div
           variants={staggerContainer}
           initial="initial"
