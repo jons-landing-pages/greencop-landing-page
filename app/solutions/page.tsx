@@ -12,6 +12,7 @@ export default function SolutionsPage() {
       <PageHero
         title="Solutions"
         subtitle="Patented technology enabling biofuel production from plant-based waste"
+        image="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=1600&q=80"
       />
       <WhyGreenCOP />
       <InnovationEdge />

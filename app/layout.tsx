@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "@/app/globals.css";
 import ClientNav from "@/components/ClientNav";
 import Footer from "@/components/Footer";
+import AmbientBg from "@/components/AmbientBg";
 
 export const metadata: Metadata = {
   title: {
@@ -32,9 +33,12 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <ClientNav />
-        {children}
-        <Footer />
+        <AmbientBg />
+        <div className="relative z-10">
+          <ClientNav />
+          {children}
+          <Footer />
+        </div>
       </body>
     </html>
   );

@@ -6,17 +6,42 @@ import { fadeInUp } from "@/lib/animations";
 interface PageHeroProps {
   title: string;
   subtitle?: string;
+  image?: string;
 }
 
-export default function PageHero({ title, subtitle }: PageHeroProps) {
+const DEFAULT_IMAGE =
+  "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=1600&q=80";
+
+export default function PageHero({
+  title,
+  subtitle,
+  image = DEFAULT_IMAGE,
+}: PageHeroProps) {
   return (
     <section
-      className="relative bg-primary/85 pt-28 pb-20"
+      className="relative pt-28 pb-20 overflow-hidden"
       style={{
         clipPath: "polygon(0 0, 100% 0, 100% 85%, 0 100%)",
       }}
     >
-      <div className="mx-auto max-w-4xl px-6 text-center text-white">
+      {/* Background image */}
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url('${image}')` }}
+      />
+      {/* Green overlay */}
+      <div className="absolute inset-0 bg-primary/80" />
+      {/* Subtle dot pattern */}
+      <div
+        className="absolute inset-0 opacity-[0.08]"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 2px 2px, #fff 1px, transparent 0)",
+          backgroundSize: "40px 40px",
+        }}
+      />
+
+      <div className="relative mx-auto max-w-4xl px-6 text-center text-white">
         {/* Eyebrow */}
         <motion.p
           {...fadeInUp}
